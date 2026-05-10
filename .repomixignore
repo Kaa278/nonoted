@@ -1,0 +1,15 @@
+# File berat & auto-generated
+pubspec.lock
+.dart_tool/
+build/
+
+# Folder Native (Hapus kalau nggak lagi benerin config OS)
+android/
+ios/
+macos/
+linux/
+windows/
+
+# Metadata IDE
+.idea/
+.vscode/
